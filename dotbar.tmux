@@ -66,7 +66,7 @@ status_right=$(get_tmux_option "@tmux-dotbar-status-right" "$left_arrow$default_
 
 # ─── Window formats ───────────────────────────────────────────────────────────
 base_window_format=$(get_tmux_option "@tmux-dotbar-window-status-format" \
- " #W│#I#{?#{>:#{window_panes},1}, #[fg=${fg_split}]${split_pane_icon}#[fg=${fg}],}#{?#{==:#{pane_current_command},bash},,#{?#{==:#{pane_current_command},zsh},,#[fg=${fg_input}]${input_icon}#[fg=${fg}]}}#{?window_bell_flag, #[fg=${fg_bell}]•#[fg=${fg}],}#{?window_activity_flag,#[fg=${fg_windows_activity}]${input_icon}#[fg=${fg}], } ")
+ " #W│#I#{?window_bell_flag,#[fg=${fg_bell}]•#[fg=${fg}],#{?window_activity_flag,#[fg=${fg_windows_activity}]${input_icon}#[fg=${fg}],#{?#{==:#{pane_current_command},bash}, ,#{?#{==:#{pane_current_command},zsh}, ,#[fg=${fg_input}]${input_icon}#[fg=${fg}]}}}}#{?#{>:#{window_panes},1}, #[fg=${fg_split}]${split_pane_icon}#[fg=${fg}],} ")
 base_window_format_current=" #W│#I#{?window_zoomed_flag, #[fg=${fg_maximized}]${maximized_pane_icon},} "
 
 # ─── SSH window formats ───────────────────────────────────────────────────────
