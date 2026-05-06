@@ -58,7 +58,8 @@ fi
 
 # Format: "editor parent/filename"
 if [ -n "$file" ]; then
-  parent=$(basename "$(dirname "$file")")
+  #parent=$(basename "$(dirname "$file")")
+  parent='**'
   filename=$(basename "$file")
   echo "${editor} ${parent}/${filename}"
 else

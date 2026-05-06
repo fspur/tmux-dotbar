@@ -17,6 +17,8 @@ tmux dotbar is a simple and minimalist status bar theme for tmux. <br>
 
 
 ## Features
+* Window session index, last window indicator by underlining Window index
+* 2-lined status bar - top: git branch info and PWD, bottom - sessions, windows
 * Icon indicator when a pane is maximized in a window
 * Icon indicator for active SSH session
 * Color indication when tmux prefix is pressed
